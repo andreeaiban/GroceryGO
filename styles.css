@@ -1,6 +1,6 @@
 body {
   font-family: sans-serif;
-  background-image: url("back.jpg");
+  background-image: url("back.svg");
   background-repeat: repeat;
   background-attachment: fixed;
   background-position: left;
@@ -132,7 +132,7 @@ div#main-content {
 
 
 .home {
-    background-image: url('home.jpeg');
+    background-image: url('home.svg');
     background-position: left;
 }
 
@@ -141,17 +141,17 @@ div#main-content {
 }
 
 .shop {
-  background-image: url('shop.jpeg');
+  background-image: url('shop.svg');
 }
 
 .about {
-  background-image: url('about.jpeg');
+  background-image: url('about.svg');
   background-position: bottom;
 
 }
 
 .contact {
-  background-image: url('contact.jpeg');
+  background-image: url('contact.svg');
   background-position: bottom;
 
 }
